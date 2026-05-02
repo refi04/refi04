@@ -37,7 +37,7 @@ const refi = {
 <tr>
 <td width="50%">
 
-#### 🏢 [Trimatra ERP](https://github.com/refi04/trimatra-erp-portfolio)
+#### 🏢 [Enterprise ERP](https://github.com/refi04/enterprise-erp-portfolio)
 Enterprise HRIS serving **200+ employees** with:
 - 🤖 AI Face Recognition (server-side)
 - 📍 Anti-Fake GPS v2 (6-layer forensics)
